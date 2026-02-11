@@ -1,6 +1,181 @@
-## नमस्ते (Namaste), I am [Dhruv Jain](https://maddhruv.dev/)
+👋 Hi, I'm Zyead Ghazoly
 
-[![YouTube Badge](https://img.shields.io/badge/-@Dhruv%20Jain-c4302b?style=flat-square&labelColor=c4302b&logo=youtube&logoColor=white&link=https://www.youtube.com/channel/UCQXt2DMbgcjO5xpAd0cFS8A)](https://www.youtube.com/channel/UCQXt2DMbgcjO5xpAd0cFS8A) [![Twitter Badge](https://img.shields.io/badge/-@maddhruv-1ca0f1?style=flat-square&labelColor=1ca0f1&logo=twitter&logoColor=white&link=https://twitter.com/maddhruv)](https://twitter.com/maddhruv) [![Linkedin Badge](https://img.shields.io/badge/-midhruvjaink-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/midhruvjaink/)](https://www.linkedin.com/in/midhruvjaink/)
-[![Gmail Badge](https://img.shields.io/badge/-dhruvjainpenny@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:dhruvjainpenny@gmail.com)](mailto:dhruvjainpenny@gmail.com)
+🚀 Front-End Developer (Junior) | React.js • Next.js
 
-### [maddhruv.dev](https://maddhruv.dev)
+Passionate about building clean, responsive, and high-performance web applications. I enjoy turning ideas into real-world products using modern front-end technologies, writing clean code, and continuously improving my skills.
+
+
+---
+
+🔗 Connect With Me
+
+  
+
+
+---
+
+🧠 About Me
+
+🎓 Front-End Developer with 6–12 months of hands-on experience through real projects.
+
+💻 Strong focus on React & Next.js ecosystem.
+
+🛠️ Passionate about problem solving, performance optimization, and clean architecture.
+
+🌱 Currently deepening my knowledge in Next.js, Data Structures & Algorithms, and Backend fundamentals.
+
+🎯 Actively preparing for Junior Front-End / Internship opportunities.
+
+
+
+---
+
+🛠️ Technical Skills
+
+💡 Core Skills
+
+HTML5
+
+CSS3
+
+JavaScript (ES6+)
+
+Responsive Web Design
+
+Cross-Browser Compatibility
+
+
+⚛️ Front-End Frameworks & Libraries
+
+React.js
+
+React Hooks
+
+Context API
+
+Next.js
+
+
+🧭 Routing & Navigation
+
+React Router
+
+useParams
+
+useNavigate
+
+useLocation
+
+Next.js App Router
+
+
+🔌 API & Data Handling
+
+REST APIs Integration
+
+Fetch API
+
+Axios
+
+JSON Handling
+
+
+🗂️ State Management
+
+useState
+
+useEffect
+
+useContext
+
+Context API
+
+
+🛠️ Tools & Technologies
+
+Git
+
+GitHub
+
+npm
+
+VS Code
+
+Chrome DevTools
+
+
+
+---
+
+📚 Currently Learning
+
+Advanced Next.js (Server & Client Components)
+
+Backend Basics (Node.js, Express, MongoDB, JWT)
+
+Data Structures & Algorithms
+
+Problem Solving
+
+
+
+---
+
+💼 Projects
+
+🛒 E-Commerce Store (React)
+
+Full responsive UI
+
+Product listing, filtering, and cart functionality
+
+Clean component structure
+
+API integration
+
+
+☀️ Weather App
+
+Real-time weather data using API
+
+Dynamic UI updates
+
+Clean and modern interface
+
+
+✅ Todo App
+
+CRUD operations
+
+Local storage support
+
+Clean UI and UX
+
+
+
+---
+
+📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ZyeadGhazoly&show_icons=true&theme=react" />
+</p><p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ZyeadGhazoly&theme=react" />
+</p>
+---
+
+🚀 Goals
+
+Land a Junior Front-End Developer position.
+
+Master Next.js & modern React patterns.
+
+Build production-grade applications.
+
+Strengthen problem-solving & algorithms skills.
+
+
+
+---
+
+⭐ If you like my work, consider giving a star to my repositories!
